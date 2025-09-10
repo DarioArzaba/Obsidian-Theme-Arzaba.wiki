@@ -14,4 +14,5 @@ Obsidian has helped me so much that I wanted to give something back to the commu
    * For me, that meant a very dark, high-contrast base with a palette of vibrant colors. Up to now, I’ve been using a heavily modified version of the Vicious theme. But I realized I wanted something that felt mine; good typography, clear and readable, and *very* colorful without being chaotic.
 5. Themes age surprisingly well. 
    * While some older ones rely on macOS-only transparency effects or are a bit outdated, many themes from the earliest days of Obsidian still work out of the box without any major updates.
-6. Broadly speaking, you can classify the themes into about 20 categories.
+6. All themes must include the words *minimal, lightweight, subtle, clean, simple, modern, cozy, sleek and colorful* somewhere in their README.
+7. Broadly speaking, you can classify the themes into about 20 categories.
