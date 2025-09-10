@@ -5,13 +5,13 @@ I want to preface this by saying: I love Obsidian. Or more specifically, I love 
 Obsidian has helped me so much that I wanted to give something back to the community. As much as I’d love to contribute something big and practical, I decided to start small: with a theme. But before diving in, I didn’t want to accidentally recolor an existing design. So (like any normal person would do, of course) I went ahead and looked through the active themes, roughly 360 of them.
 
 1. Obsidian is extremely customizable. 
-  1. Everybody should make it their own, customization is part of its essence. Whether it’s changing the accent color, tweaking a downloaded theme with [Style Settings plugin](https://github.com/mgmeyers/obsidian-style-settings), or going all in and [building your own](https://docs.obsidian.md/Themes/App+themes/Build+a+theme), the process is simple, fun, and surprisingly rewarding.
+   * Everybody should make it their own, customization is part of its essence. Whether it’s changing the accent color, tweaking a downloaded theme with [Style Settings plugin](https://github.com/mgmeyers/obsidian-style-settings), or going all in and [building your own](https://docs.obsidian.md/Themes/App+themes/Build+a+theme), the process is simple, fun, and surprisingly rewarding.
 2. Every theme is unique. 
-  1. They aren’t just utilitarian, they’re expressions of the taste, personality, and even mood of the authors and users. A theme is often less about strict functionality and more about capturing a vibe or aesthetic. 
+   * They aren’t just utilitarian, they’re expressions of the taste, personality, and even mood of the authors and users. A theme is often less about strict functionality and more about capturing a vibe or aesthetic. 
 3. The CSS code itself is wildly varied. 
-  1. Some themes are beasts with deeply thought-out scope and structure like Blue Topaz, while others are lean and minimalistic, like Cocoa. Both have their place, and seeing them side by side in the theme browser is a reminder of just how diverse the approaches can be.
+   * Some themes are beasts with deeply thought-out scope and structure like Blue Topaz, while others are lean and minimalistic, like Cocoa. Both have their place, and seeing them side by side in the theme browser is a reminder of just how diverse the approaches can be.
 4. I started to define what I wanted for myself. 
-  1. For me, that meant a very dark, high-contrast base with a palette of vibrant colors. Up to now, I’ve been using a heavily modified version of the Vicious theme. But I realized I wanted something that felt mine; good typography, clear and readable, and *very* colorful without being chaotic.
+   * For me, that meant a very dark, high-contrast base with a palette of vibrant colors. Up to now, I’ve been using a heavily modified version of the Vicious theme. But I realized I wanted something that felt mine; good typography, clear and readable, and *very* colorful without being chaotic.
 5. Themes age surprisingly well. 
-  1. While some older ones rely on macOS-only transparency effects or are a bit outdated, many themes from the earliest days of Obsidian still work out of the box without any major updates.
+   * While some older ones rely on macOS-only transparency effects or are a bit outdated, many themes from the earliest days of Obsidian still work out of the box without any major updates.
 6. Broadly speaking, you can classify the themes into about 20 categories.
