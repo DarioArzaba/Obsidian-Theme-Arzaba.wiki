@@ -13,7 +13,7 @@ Obsidian has helped me so much that I wanted to give something back to the commu
 3. The CSS code itself is wildly varied.
    * Some themes are beasts with deeply thought-out scope and structure like [Blue Topaz](https://github.com/PKM-er/Blue-Topaz_Obsidian-css/blob/master/theme.css), while others are lean and minimalistic, like [Cocoa](https://github.com/incantatem2/Obsidian-cocoa/blob/main/theme.css). Both have their place, and seeing them side by side in the theme browser is a reminder of just how diverse the approaches can be.
 4. I started to define what I wanted for myself. 
-   * For me, that meant a very dark, high-contrast base with a palette of vibrant colors. Up to now, I've been using a heavily modified version of the [Vicious ](https://github.com/zaheralmajed/vicious-theme-obsidian/tree/main) theme. But I realized I wanted something that felt mine with good typography, readable, and *very* colorful without being chaotic.
+   * For me, that meant a very dark, high-contrast base with a palette of vibrant colors. Up to now, I've been using a heavily modified version of the [Vicious ](https://github.com/zaheralmajed/vicious-theme-obsidian/tree/main) theme. But I realized I wanted something that felt mine with good typography, readable, and *very* colorful without feeling chaotic.
 5. Themes age surprisingly well. 
    * While some older ones rely on macOS-only transparency effects or are a bit outdated, many themes from the earliest days of Obsidian still work out of the box without any major updates.
 6. All themes **must** include the words *minimal, lightweight, subtle, clean, simple, modern, cozy, sleek and colorful* somewhere in their README.
