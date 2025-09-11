@@ -18,3 +18,7 @@ Obsidian has helped me so much that I wanted to give something back to the commu
    * While some older ones rely on macOS-only transparency effects or are a bit outdated, many themes from the earliest days of Obsidian still work out of the box without any major updates.
 6. All themes **must** include the words *minimal, lightweight, subtle, clean, simple, modern, cozy, sleek and colorful* somewhere in their README.
 7. Broadly speaking, you can classify the themes [into about 18 categories](https://github.com/DarioArzaba/Obsidian-Theme-Arzaba/wiki/Theme-Classification).
+
+# How
+
+https://gist.github.com/DarioArzaba/f33a8beb2864310c9133d1dd81d14bd5
