@@ -4,7 +4,7 @@ I want to preface this by saying: I love Obsidian. Or more specifically, I love 
 
 > TL;DR: I was bored, like obsidian and wanted to take my customization to the go to the next level. 
 
-Obsidian has helped me so much that I wanted to give something back to the community. As much as I’d love to contribute something big and practical, I decided to start small: with a theme. But before diving in, I didn’t want to accidentally recolor an existing design. So (like any normal person would do lol) I went ahead and looked through the active themes, [roughly 360 of them](https://github.com/DarioArzaba/Obsidian-Theme-Arzaba/wiki/Theme-Classification).
+Obsidian has helped me so much that I wanted to give something back to the community. As much as I’d love to contribute something big and practical, I decided to start small: with a theme. But before diving in, I didn’t want to accidentally recolor an existing design. So (like any normal person would do lol) I went ahead and looked through the active themes, [roughly 360 of them](https://github.com/DarioArzaba/Obsidian-Theme-Arzaba/wiki/Theme-Classification). Here is what I learned:
 
 1. Obsidian is extremely customizable. 
    * Everybody should make it their own, customization is part of its essence. Whether it’s changing the accent color, tweaking a downloaded theme with [Style Settings plugin](https://github.com/mgmeyers/obsidian-style-settings), or going all in and [building your own](https://docs.obsidian.md/Themes/App+themes/Build+a+theme), the process is simple, fun, and surprisingly rewarding.
