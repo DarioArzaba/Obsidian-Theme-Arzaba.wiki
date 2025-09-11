@@ -1,4 +1,4 @@
-This is a broad (and very subjective) taxonomy of the current theme landscape (as of August 2025):
+This is a broad (and very subjective) taxonomy of the current theme landscape as of August 2025:
 
 ***
 
