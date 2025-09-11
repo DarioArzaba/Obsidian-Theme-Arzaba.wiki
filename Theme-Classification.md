@@ -218,7 +218,7 @@ Deep purple moods that channel synthwave and retrofuturism. These themes are all
 
 <img alt="Purple themes examples one" src="https://github.com/user-attachments/assets/6567df2e-28c0-457e-9c00-35dccac4b51f" />
 
-<img  alt="Purple themes examples two" src="https://github.com/user-attachments/assets/2a04d9d2-995c-49e9-9089-4a114028059c" />
+<img alt="Purple themes examples two" src="https://github.com/user-attachments/assets/2a04d9d2-995c-49e9-9089-4a114028059c" />
 
 
 ***
@@ -459,7 +459,7 @@ Designs built around a single (or two) accent colors including rose-pine pinks, 
 
 ***
 
-<img  alt="Mono themes examples one" src="https://github.com/user-attachments/assets/3f67e6c2-ddf2-46c0-8548-1ae9c7fd4b9b" />
+<img alt="Mono themes examples one" src="https://github.com/user-attachments/assets/3f67e6c2-ddf2-46c0-8548-1ae9c7fd4b9b" />
 
 <img alt="Mono themes examples two" src="https://github.com/user-attachments/assets/ca547540-5956-4cfb-bdbe-109e6b6a1618" />
 
@@ -558,7 +558,7 @@ A large category, out of the box these themes are very similar to standard Obsid
 
 <img  alt="Default themes examples one" src="https://github.com/user-attachments/assets/1bee6d1b-622d-4fa1-ad0f-8b0a9571bc7e" />
 
-<img " alt="Default themes examples two" src="https://github.com/user-attachments/assets/c6e9bfeb-fbc8-4913-a88f-17749e8ed6b6" />
+<img alt="Default themes examples two" src="https://github.com/user-attachments/assets/c6e9bfeb-fbc8-4913-a88f-17749e8ed6b6" />
 
 
 ***
