@@ -2,7 +2,7 @@ I want to preface this by saying: I love Obsidian. Or more specifically, I love 
 
 # Why
 
-> TL;DR: I was bored, liked obsidian and wanted to take my customization to the go to the next level. 
+> TL;DR: I was bored, like obsidian and wanted to take my customization to the go to the next level. 
 
 Obsidian has helped me so much that I wanted to give something back to the community. As much as I’d love to contribute something big and practical, I decided to start small: with a theme. But before diving in, I didn’t want to accidentally recolor an existing design. So (like any normal person would do lol) I went ahead and looked through the active themes, [roughly 360 of them](https://github.com/DarioArzaba/Obsidian-Theme-Arzaba/wiki/Theme-Classification).
 
