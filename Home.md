@@ -1,6 +1,6 @@
-I want to preface this by saying: I love Obsidian. Or more specifically, I love the ide it represents. For writers, programmers, and knowledge seekers, the promise of a tool like this is nothing short of tantalizing. So first off, thank you to the [Obsidian team](https://obsidian.md/about) for maintaining and updating such an incredible tool.
+I want to preface this by saying: I love Obsidian. Or more specifically, I love the idea it represents. For writers, programmers, and knowledge seekers, the promise of a tool like this is nothing short of tantalizing. So first off, thank you to the [Obsidian team](https://obsidian.md/about) for maintaining and updating such an incredible tool.
 
-# Why
+# Why this theme
 
 Obsidian has helped me so much that I wanted to give something back to the community. As much as I’d love to contribute something big and practical, I decided to start small: with a theme. But before diving in, I didn’t want to accidentally recolor an existing design. So (like any normal person would do, of course) I went ahead and looked through the active themes, roughly 360 of them.
 
@@ -16,3 +16,5 @@ Obsidian has helped me so much that I wanted to give something back to the commu
    * While some older ones rely on macOS-only transparency effects or are a bit outdated, many themes from the earliest days of Obsidian still work out of the box without any major updates.
 6. All themes must include the words *minimal, lightweight, subtle, clean, simple, modern, cozy, sleek and colorful* somewhere in their README.
 7. Broadly speaking, you can classify the themes into about 20 categories.
+
+TLDR: I was bored, liked obsidian and wanted to take my customization to the next level.
