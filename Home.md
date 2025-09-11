@@ -1,6 +1,6 @@
 I want to preface this by saying: I love Obsidian. Or more specifically, I love the idea it represents. For writers, programmers, and knowledge seekers, the promise of a tool like this is nothing short of tantalizing. So first off, thank you to the [Obsidian team](https://obsidian.md/about) for maintaining and updating such an incredible tool. ❤️ 
 
-# Why this theme
+# Why
 
 > TL;DR: I was bored, liked obsidian and wanted to take my customization to the go to the next level. 
 
